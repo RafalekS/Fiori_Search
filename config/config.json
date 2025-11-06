@@ -1,0 +1,13 @@
+{
+  "api_base_url": "https://fioriappslibrary.hana.ondemand.com",
+  "api_timeout": 30,
+  "cache_size": 50,
+  "max_search_length": 100,
+  "window_title": "Fiori App Search",
+  "window_width": 1400,
+  "window_height": 800,
+  "theme": "Espresso",
+  "stylesheet_file": "",
+  "ui_file": "config/ui/main_window.ui",
+  "log_file": "logs/fiori_search.log"
+}

@@ -149,7 +149,7 @@ pip install PyQt6
 ## Credits
 
 **Author:** Rafal Staska
-**Organization:** Idorsia Pharmaceuticals
+**Organization:** RLS SAP Security Ltd.
 **License:** Internal use
 
 Built with PyQt6 and the SAP Fiori Apps Library API.
